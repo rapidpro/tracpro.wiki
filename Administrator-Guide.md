@@ -26,3 +26,22 @@ There won't be much to see until you tell TracPro about which flows and groups t
  * Navigate to _Administration_ &rarr; _Polls_ and click _Select_ to select which flows in RapidPro will be used as polls in TracPro
  * Navigate to _Administration_ &rarr; _Reporter Groups_ and click _Select_ to select which contact groups in RapidPro will be used as reporter groups in TracPro
  * Navigate to _Administration_ &rarr; _Regions_ and click _Select_ to select which contact groups in RapidPro will be used as regions in TracPro. This will trigger a fetch of all contacts from those groups.
+
+## Management Tasks
+
+### Fetching old runs
+
+If a new poll is added, TracPro will only track runs made after the poll has been added. If you need to fetch older runs, then there is a management task which allows you to do this. The command takes two parameters:
+
+1. The database id of the organization
+2. A number of minutes, hours or days
+
+For example:
+
+```
+% ./manage.py fetchruns 1 --minutes=45  # fetches all runs for org #1 made in the last 45 minutes
+% ./manage.py fetchruns 2 --hours=6  # fetches all runs for org #2 made in the last 6 hours
+% ./manage.py fetchruns 3 --days=2  # fetches all runs for org #3 made in the last 2 days (48 hours)
+```
+
+**One should use this command with caution as it could potentially try to download a very high number of runs**

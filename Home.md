@@ -2,7 +2,7 @@ TracPro is a minimal, generic dashboard for polls in any [RapidPro](http://rapid
 
 TracPro was built for UNICEF by [Nyaruka](http://nyaruka.com).
 
-### See Also
+### Documentation
 * [Technical Overview](https://github.com/rapidpro/tracpro/wiki/Technical-Overview) - overview of core concepts and features provided by TracPro.
 * [Administrator Guide](https://github.com/rapidpro/tracpro/wiki/Administrator-Guide) - step-by-step instructions for installing and maintaining a TracPro server.
 * [Developer Guide](https://github.com/rapidpro/tracpro/wiki/Developer-Guide) - step-by-step instructions for new TracPro developers.

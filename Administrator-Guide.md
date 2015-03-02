@@ -1,6 +1,12 @@
+## System Requirements
+
+ * [PostgreSQL](http://www.postgresql.org/)
+ * [Redis](http://redis.io/)
+ * [Python 2.7](https://www.python.org/)
+
 ## Getting Started
 
-The following steps take you through the process of creatin. If you are using your local development installation, then ensure that both the webserver and celery are running.
+The following steps take you through the process of creating a new organization in TracPro. If you are using your local development installation, then ensure that both the webserver and celery are running.
  
 ### Creating An Organization
 

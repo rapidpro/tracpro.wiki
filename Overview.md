@@ -1,0 +1,38 @@
+## Concepts
+
+* `Polls` are RapidPro flows. Click on the name of a poll to see a summary of the responses over time and dates it was conducted.
+* `Issues` are the dates a poll was conducted. Click on a poll date to see a summary of just the responses for that date, participation among reporter groups, send a message to contacts, individual responses, and export responses.
+* `Contacts` are the same as in RapidPro, they are the respondents of polls.
+* `Supervisors` could be, for example, a provincial monitoring officer in a ministry. They are meant to see a particular region or multiple regions, and encourage participation by seeing who is responding, and restart polls. Supervisors also manage contacts.
+* `Administrators` setup TracPro for an org and can manage everything supervisors can, in addition to managing supervisors.
+* `Regions` are administrative areas, and can be anything, for example a city, county, or state in the USA. They must be configured as contact groups in RapidPro first.
+* `Reporter groups` are types of contacts, such as head teachers, or grade 5 teachers. They must be configured as contact groups in RapidPro first.
+* `Facility codes` are a contact field that indicates the facility of the contact. They can be added in TracPro but are better managed in RapidPro.
+
+## Features
+
+**Administrator accounts**: Configure a dashboard for any org, such as choosing polls, reporter groups, and regions to make available. [how do we add admins?]
+
+**Supervisor management**: Administrators can easily add, remove, and configure supervisors. Administators set up any desired access to particular regions for supervisors.
+
+**Contact management**: Supervisors can create, manage, and remove contacts, including changing their region, reporter group, facility and language, and all those changes are synchronized in the background with RapidPro.
+
+**Start polls**: Any poll brought into TracPro can be started ad-hoc.
+
+**Send messages**: Send messages about polls to non-responsive contacts, responsive contacts or all contacts of a group.
+
+**Activity**: See the most active regions and the most active reporter groups.
+
+**Participation**: See participation of every contact in all polls on one page.
+
+**Right-to-left (RTL) language support**: Any language can be displayed, whether left-to-right or right-to-left with content switching correctly too.
+
+**Easy translations**: TracPro uses Transifex.com, the easy way to add a translation. Anyone can add translations that are then available for others to use in their TracPro dashboard.
+
+**Automatic charts**: Simple analytics are automatically created because TracPro and RapidPro know what the type of response is for a flow step, i.e. numeric, multiple choice, open-ended text, or audio recording from IVR. Responses can be seen for time-series or for one poll issue.
+
+**Export as CSV**: Export data from TracPro into CSV format, which can easily be imported into Microsoft Excel or other tools.
+
+**Edit poll names**: Change any poll description.
+
+**Mobile-ready**: TracPro works in smartphone and tablet browsers.

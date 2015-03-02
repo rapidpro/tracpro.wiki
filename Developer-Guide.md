@@ -1,5 +1,3 @@
-# Developer Guide
-
 ## Enviroment Setup
 
 Clone the project source code:

@@ -1,4 +1,4 @@
-## Enviroment Setup
+## Environment Setup
 
 Clone the project source code:
 
@@ -54,6 +54,13 @@ To run background tasks, you'll also need to start celery:
 % celery -A tracpro worker -B -l info
 ```
 
+## Running Tests
+
+```
+% coverage run --source="." manage.py test --verbosity=2 --noinput
+% coverage report -m --include="tracpro/*" --omit="*/migrations/*,*/tests.py"
+```
+
 ## Subdomain Setup
 
 TracPro uses subdomains to determine which organization a user is currently accessing. For example, if you create an organization with the subdomain _testing_, you should configure that as an alias for localhost. On a UNIX-like system you would edit /etc/hosts as follows:
@@ -62,9 +69,7 @@ TracPro uses subdomains to determine which organization a user is currently acce
 127.0.0.1	localhost testing.localhost
 ```
 
-## Running Tests
+## RapidPro Integration
 
-```
-% coverage run --source="." manage.py test --verbosity=2 --noinput
-% coverage report -m --include="tracpro/*" --omit="*/migrations/*,*/tests.py"
-```
+The default development settings file connects to [rapidpro.io](http://rapidpro.io). To integrate with a different 
+RapidPro instance, either edit this file or create a new settings file.
